@@ -6,17 +6,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bootstrap 5</title>
     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="node_modules/bootstrap-icons/font/bootstrap-icons.css">
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <nav class="navbar navbar-expand-lg bg-dark fixed-top">
         <div class="container">
 
             <!--Brand-->
-            <a class="navbar-brand fw-bold" href="#">NexaTech</a>
+            <a class="navbar-brand fw-bold text-white" href="#">NexaTech</a>
 
             <!--Toggle Button-->
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-menu" type="button">
+            <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#navbar-menu"
+                type="button">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
@@ -27,19 +29,19 @@
                 <ul class="navbar-nav ms-auto">
 
                     <li class="nav-item">
-                        <a class="nav-link active" href="#">Home</a>
+                        <a class="nav-link active text-white" href="#hero">Home</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Features</a>
+                        <a class="nav-link text-white" href="#features">Features</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#">About</a>
+                        <a class="nav-link text-white" href="#">About</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Contact</a>
+                        <a class="nav-link text-white" href="#">Contact</a>
                     </li>
 
                     <!-- <li class="nav-item">
@@ -59,37 +61,135 @@
         </div>
     </nav>
 
-    <div class="container mt-5">
-        <div class="row align-items-center">
-            <div class="col-lg-6 border p-5">
-                <p class="fw-bold text-primary mb-3">Trusted by 10,000+ developers</p>
-                <h1 class="display-4">Build <span class="text-secondary">Software</span> Faster and Better
-                </h1>
-                <p class="mt-3 fw-normal text-muted">Launch modern web applications with Bootstrap in record time.</p>
-                <div class="mt-3">
-                    <button class="btn btn-primary me-2" type="button">Get Started</button>
-                    <button class="btn btn-outline-primary" type="button">Learn more</button>
-                </div>
+    <section class="bg-info border-bottom" id="hero">
+        <div class="container mt-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 p-5">
+                    <p class="fw-bold text-light mb-3">Trusted by 10,000+ developers</p>
+                    <h1 class="display-4 text-white">Build <span class="text-warning">Software</span> Faster and
+                        Better
+                    </h1>
+                    <p class="mt-3 fw-normal text-muted">Launch modern web applications with Bootstrap in record time.
+                    </p>
+                    <div class="mt-3">
+                        <button class="btn btn-light me-2" type="button">Get Started</button>
+                        <button class="btn btn-outline-light" type="button">Learn more</button>
+                    </div>
 
-            </div>
-            <div class="col-lg-6 border p-5">
-                <div class="card">
-                    <div class="card-body">
-                        <h5 class="card-title">
-                            Project Dashboard
-                        </h5>
-                        <p class="card-text">
-                            Manage projects, teams and analytics.
-                        </p>
-                        <a href="#" class="btn btn-primary">
-                            View Dashboard
-                        </a>
+                </div>
+                <div class="col-lg-6 p-5">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                Project Dashboard
+                            </h5>
+                            <p class="card-text">
+                                Manage projects, teams and analytics.
+                            </p>
+                            <div class="mb-3">
+                                <div class="row">
+                                    <div class="col-9 text-muted">Active Projects</div>
+                                    <div class="col-3 fw-bold text-end">24</div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-9 text-muted">Team Members</div>
+                                    <div class="col-3 fw-bold text-end">18</div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-9 text-muted">Task Completed</div>
+                                    <div class="col-3 fw-bold text-end">540</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-primary">
+                                View Dashboard
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-    </div>
+    </section>
+
+
+    <!--Why should i use your product?-->
+    <section class="border-bottom bg-secondary" id="features">
+        <div class="container mb-5">
+            <h2 class="display-6 text-center text-light py-3 fw-semibold">
+                <hr>Features
+            </h2>
+            <p class="text-center text-white">Discover why thousands of developers choose NexaTech.</p>
+            <div class="row mt-3 g-5">
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex display-6  justify-content-evenly align-items-center mb-3">
+                                <i class="bi bi-lightning-charge text-warning"></i>
+                            </div>
+                            <h5 class="card-title fw-bold p-3">Fast Development</h5>
+                            <p class="card-text p-3">
+                                Build applications quickly with ready-made components.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex display-6  justify-content-evenly align-items-center mb-3">
+                                <i class="bi bi-lock text-primary"></i>
+                            </div>
+                            <h5 class="card-title fw-bold p-3">Secure by Default</h5>
+                            <p class="card-text p-3">
+                                Industry-standard security practices built in.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-evenly align-items-center mb-3"><i
+                                    class="bi bi-graph-up display-6 text-success"></i></div>
+                            <h5 class="card-title fw-bold p-3">Easy to Scale</h5>
+                            <p class="card-text p-3">
+                                Grow from small projects to enterprise applications.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="border-bottom bg-body-secondary" id="statistics">
+        <div class="container mb-5">
+            <h3 class="display-6 text-center fw-semibold py-3">
+                <hr>Statistics
+            </h3>
+            <div class="row g-5 mt-3">
+                <div class="col-lg-3">
+                    <h5 class="display-5 fw-semibold text-success">15K+</h5>
+                    <p>Happy Developers</p>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="display-5 fw-semibold text-primary">98%</h5>
+                    <p>Customer Satisfaction</p>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="display-5 fw-semibold text-danger">24/7</h5>
+                    <p>Support</p>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="display-5 fw-semibold text-success">120+</h5>
+                    <p>Countries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gradient">
+        <br>
+    </section>
     <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
 </body>
 
